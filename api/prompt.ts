@@ -14,4 +14,4 @@ function Prompt(industry: string) {
     }
 }
 
-export default Prompt;
+export default Prompt; 

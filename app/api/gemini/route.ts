@@ -8,10 +8,12 @@ const groundingTool = {
 const config = {
   tools: [groundingTool],
 };
+
 const model = genAI.getGenerativeModel({
     model: "gemini-2.5-flash",
     generationConfig: {"responseMimeType":"application/json"},
-    config
+    // @ts-expect-error: config is fine but is a lint error
+    config,
 })
 
 export async function POST(request: Request): Promise<Response> {

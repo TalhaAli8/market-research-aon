@@ -20,7 +20,7 @@ export default function ListBox() {
   const onSubmit = async () => {
     const prompt = Prompt(selectedIndustry.name);
     try {
-      const response = await fetch(`${baseURL}/api/gemini`, {
+      const response = await fetch("/api/gemini", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -29,6 +29,7 @@ export default function ListBox() {
       })
       const data = await response.json();
       const j_obj = JSON.parse(data.summary);
+      console.log(data);
       console.log(j_obj);
       return data;
     } catch (error) {

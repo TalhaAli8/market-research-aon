@@ -12,6 +12,7 @@ const industry = [
 ]
 
 const baseURL = "https://nextjs-rose-sigma-78.vercel.app";
+// const baseURL = "http://localhost:3000";
 
 export default function ListBox() {
   const [selectedIndustry, setSelectedIndustry] = useState(industry[0])

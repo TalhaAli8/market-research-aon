@@ -11,7 +11,7 @@ const industry = [
   { id: 5, name: "Education" },
 ]
 
-const baseURL = `${window.location.protocol}//${window.location.host}`;
+const baseURL = "https://nextjs-rose-sigma-78.vercel.app";
 
 export default function ListBox() {
   const [selectedIndustry, setSelectedIndustry] = useState(industry[0])

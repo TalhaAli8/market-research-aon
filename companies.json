@@ -1,0 +1,207 @@
+[
+  {
+    "company_name": "Founder Directory",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/founders"
+  },
+  {
+    "company_name": "DoorDash",
+    "description": "Summer 2013ConsumerFood and Beverage",
+    "website": "https://www.ycombinator.com/companies/doordash"
+  },
+  {
+    "company_name": "Coinbase",
+    "description": "Summer 2012FintechBanking and Exchange",
+    "website": "https://www.ycombinator.com/companies/coinbase"
+  },
+  {
+    "company_name": "Airbnb",
+    "description": "Winter 2009ConsumerTravel, Leisure and Tourism",
+    "website": "https://www.ycombinator.com/companies/airbnb"
+  },
+  {
+    "company_name": "Oklo",
+    "description": "Summer 2014IndustrialsEnergy",
+    "website": "https://www.ycombinator.com/companies/oklo"
+  },
+  {
+    "company_name": "Instacart",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/instacart"
+  },
+  {
+    "company_name": "Rigetti Computing",
+    "description": "Summer 2014IndustrialsManufacturing and Robotics",
+    "website": "https://www.ycombinator.com/companies/rigetti-computing"
+  },
+  {
+    "company_name": "GitLab",
+    "description": "Winter 2015B2BEngineering, Product and Design",
+    "website": "https://www.ycombinator.com/companies/gitlab"
+  },
+  {
+    "company_name": "Dropbox",
+    "description": "Summer 2007B2BProductivity",
+    "website": "https://www.ycombinator.com/companies/dropbox"
+  },
+  {
+    "company_name": "Matterport",
+    "description": "Winter 2012ConsumerVirtual and Augmented Reality",
+    "website": "https://www.ycombinator.com/companies/matterport"
+  },
+  {
+    "company_name": "Amplitude",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/amplitude"
+  },
+  {
+    "company_name": "PagerDuty",
+    "description": "Summer 2010B2BEngineering, Product and Design",
+    "website": "https://www.ycombinator.com/companies/pagerduty"
+  },
+  {
+    "company_name": "Ginkgo Bioworks",
+    "description": "Summer 2014HealthcareIndustrial Bio",
+    "website": "https://www.ycombinator.com/companies/ginkgo-bioworks"
+  },
+  {
+    "company_name": "Weave",
+    "description": "Winter 2014B2BOffice Management",
+    "website": "https://www.ycombinator.com/companies/weave"
+  },
+  {
+    "company_name": "Pardes Biosciences",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/pardes-bio"
+  },
+  {
+    "company_name": "Embark Trucks",
+    "description": "Winter 2016IndustrialsAutomotive",
+    "website": "https://www.ycombinator.com/companies/embark-trucks"
+  },
+  {
+    "company_name": "Lucira Health",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/lucira-health"
+  },
+  {
+    "company_name": "Momentus",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/momentus"
+  },
+  {
+    "company_name": "Segment",
+    "description": "Summer 2011B2BAnalytics",
+    "website": "https://www.ycombinator.com/companies/segment"
+  },
+  {
+    "company_name": "Algolia",
+    "description": "Winter 2014B2BEngineering, Product and Design",
+    "website": "https://www.ycombinator.com/companies/algolia"
+  },
+  {
+    "company_name": "Truebill",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/truebill"
+  },
+  {
+    "company_name": "Twitch",
+    "description": "Winter 2007ConsumerContent",
+    "website": "https://www.ycombinator.com/companies/twitch"
+  },
+  {
+    "company_name": "PlanGrid",
+    "description": "Winter 2012Real Estate and ConstructionConstruction",
+    "website": "https://www.ycombinator.com/companies/plangrid"
+  },
+  {
+    "company_name": "Bellabeat",
+    "description": "Winter 2014ConsumerConsumer Electronics",
+    "website": "https://www.ycombinator.com/companies/bellabeat"
+  },
+  {
+    "company_name": "Cruise",
+    "description": "Winter 2014IndustrialsAutomotive",
+    "website": "https://www.ycombinator.com/companies/cruise"
+  },
+  {
+    "company_name": "Benchling",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/benchling"
+  },
+  {
+    "company_name": "Casetext",
+    "description": "Summer 2013B2BLegal",
+    "website": "https://www.ycombinator.com/companies/casetext"
+  },
+  {
+    "company_name": "Bird",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/bird"
+  },
+  {
+    "company_name": "Brex",
+    "description": "Winter 2017FintechBanking and Exchange",
+    "website": "https://www.ycombinator.com/companies/brex"
+  },
+  {
+    "company_name": "The Athletic",
+    "description": "Summer 2016ConsumerContent",
+    "website": "https://www.ycombinator.com/companies/the-athletic"
+  },
+  {
+    "company_name": "Codecademy",
+    "description": "Summer 2011Education",
+    "website": "https://www.ycombinator.com/companies/codecademy"
+  },
+  {
+    "company_name": "Checkr",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/checkr"
+  },
+  {
+    "company_name": "Lever",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/lever"
+  },
+  {
+    "company_name": "Clipboard",
+    "description": "Winter 2017Consumer",
+    "website": "https://www.ycombinator.com/companies/clipboard"
+  },
+  {
+    "company_name": "Heap",
+    "description": "Winter 2013B2BAnalytics",
+    "website": "https://www.ycombinator.com/companies/heap"
+  },
+  {
+    "company_name": "Sendwave",
+    "description": "Winter 2012FintechPayments",
+    "website": "https://www.ycombinator.com/companies/sendwave"
+  },
+  {
+    "company_name": "Deel",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/deel"
+  },
+  {
+    "company_name": "Clever",
+    "description": "Summer 2012Education",
+    "website": "https://www.ycombinator.com/companies/clever"
+  },
+  {
+    "company_name": "CaperPlug-and-play cashier-less retail powered by computer vision and AI",
+    "description": "",
+    "website": "https://www.ycombinator.com/companies/caper"
+  },
+  {
+    "company_name": "EquipmentShare",
+    "description": "Winter 2015Real Estate and ConstructionConstruction",
+    "website": "https://www.ycombinator.com/companies/equipmentshare"
+  },
+  {
+    "company_name": "Reddit",
+    "description": "Summer 2005ConsumerContent",
+    "website": "https://www.ycombinator.com/companies/reddit"
+  }
+]
